@@ -1,0 +1,1 @@
+# AI-SmartShelfX_project
