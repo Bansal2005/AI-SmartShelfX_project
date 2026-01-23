@@ -79,3 +79,8 @@ Provides insights into inventory trends, usage patterns, and system performance.
 - MySQL
 - Postman (for API testing)
 
+
+
+## 📊 Project Presentation
+The project presentation is available
+- `SmartShelfX_Finalppt.pptx`
